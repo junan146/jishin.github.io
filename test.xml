@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
-  <Say language="ko-KR" voice="alice">안녕하세요. 이 전화는 지신 voice AI를 테스트하는 중입니다.</Say>
+  <Say language="ko-KR" voice="kimberly">안녕하세요. 이 전화는 지신 voice AI를 테스트하는 중입니다.</Say>
 </Response>
